@@ -1,0 +1,16 @@
+## Politics of branches
+
+* **master** - contains all changes, it's latest state of project
+* **ex-***** - contains resolving of concrete home exercise plus code of previous exercises. By these branches, you can observe the development of project step-by-step.
+
+## Descriptions of branches (in order of adding to the project)
+* **ex-1-base** - Hello World (video TBD, lecture TBD, homework TBD)
+* **ex-2-views** - Views (video TBD, lecture TBD, homework TBD)
+* **ex-3-lists** - Lists & Adapters (video TBD, lecture TBD, homework TBD)
+* **ex-4-fragments** - Fragments (video TBD, lecture TBD, homework TBD)
+* **ex-5-threads** - Threads (video TBD, lecture TBD, homework TBD)
+* **ex-6-architecture-components** - Architecture Components (video TBD, lecture TBD, homework TBD)
+* **ex-7-network** - Networking (video TBD, lecture TBD, homework TBD)
+* **ex-8-persistency** - Persistency (video TBD, lecture TBD, homework TBD)
+* **ex-9-background-work** - Working from background (video TBD, lecture TBD, homework TBD)
+* **ex-10-notifications-broadcasts** - Notifications & Broadcasts (video TBD, lecture TBD, homework TBD)
