@@ -4,6 +4,7 @@
 * **ex-***** - contains resolving of concrete home exercise plus code of previous exercises. By these branches, you can observe the development of project step-by-step.
 
 ## Descriptions of branches (in order of adding to the project)
+* **ex-0-first-steps** - First steps (video N/A, [lecture](https://drive.google.com/open?id=1iZp3eh04OlqJXHlILmpLVrRjkEc_mzy2bP0AixC2cOU), [homework](https://drive.google.com/open?id=1eeePEz5JsHIjJoSDlryulvhGpU5pKxR4))
 * **ex-1-base** - Hello World (video TBD, lecture TBD, homework TBD)
 * **ex-2-views** - Views (video TBD, lecture TBD, homework TBD)
 * **ex-3-lists** - Lists & Adapters (video TBD, lecture TBD, homework TBD)
