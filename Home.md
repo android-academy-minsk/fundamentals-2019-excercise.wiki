@@ -10,7 +10,7 @@
 * **ex-4-lists** - Lists & Adapters ([video](https://www.youtube.com/watch?v=T9sdi6AQlaQ), [lecture](https://docs.google.com/presentation/d/1FJ8K_sTQEYejk326kplumjbkw2TX7QqEmNHS1OH_l30), [homework](https://docs.google.com/presentation/d/1IzztpZ57LsZX0sjO1Ud8B20mTqV04mC2E2KqW3FAtg8))
 * **ex-5-fragments** - Fragments ([video](https://www.youtube.com/watch?v=AwjfljXqsVk), [lecture](https://docs.google.com/presentation/d/1yQmVtiQvTiO5YVlZm_J5Oxlw4z5ooFubKe_CNepUBz8), [homework](https://docs.google.com/presentation/d/1v36xcaSrt3L4uGOYeqOZo7kpan-lSppkT18UPzhnlFw))
 * **ex-6-threads** - Threads ([video](https://www.youtube.com/watch?v=DwcC4GRLz34), [lecture](https://docs.google.com/presentation/d/15sCJ3lBWl7q4YjgiHnZT3YMD51PJVVNSmpSx8orsGn0), [homework](https://docs.google.com/presentation/d/15HIzZp3ZQX_tOeaBsSLj6uzHQyFSBQ_WJy2m_BSqo9c))
-* **ex-7-architecture-components** - Architecture Components (video TBD, lecture TBD, homework TBD)
+* **ex-7-architecture-components** - Architecture Components ([video](https://www.youtube.com/watch?v=1ak_3EGHk38), [lecture](https://docs.google.com/presentation/d/11-raUP1QnbyhY_Ue2mBAy0V2vhLNil1QD3V6BGLNN-A/edit?usp=sharing), [homework](https://docs.google.com/presentation/d/1NJecq-HimTqQKJil3UIBS7Wnh6xpxOdk_iLk6II-gNE/edit?usp=sharing))
 * **ex-8-network** - Networking (video TBD, lecture TBD, homework TBD)
 * **ex-9-persistency** - Persistency (video TBD, lecture TBD, homework TBD)
 * **ex-10-background-work** - Working from background (video TBD, lecture TBD, homework TBD)
